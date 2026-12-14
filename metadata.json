@@ -1,0 +1,6 @@
+{
+  "name": "Savor — Cold-Pressed Daily Green Supplement",
+  "description": "Premium cold-pressed daily green supplement juices in 97% plant-based eco-conscious cartons. Interactive 3D packaging showcase and wellness storefront.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
